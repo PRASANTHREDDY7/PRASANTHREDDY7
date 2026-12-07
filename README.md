@@ -1,4 +1,4 @@
-# Hi, I'm Prasanth 👋
+# Hi, I'm Prasanth Reddy👋
 
 **Data analyst → AI engineer.** I started with data: cleaning it, analyzing it and building dashboards. Now I build machine-learning models and AI agents on top of it, and I test them like products: with evaluation sets, guardrails and humans in the loop.
 
